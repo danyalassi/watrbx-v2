@@ -1,4 +1,9 @@
 # watrbx 2015/2016
+* Todo list:
+1. Implement storing assets with name and etc instead of just assets content
+2. Implement auto private migrator (soon)
+3. Implement fix to some slow pages (soon)
+
 a march 2016 roblox private server
 
 (it says 2015/2016 because some pages are taken from dec 2015)
@@ -25,3 +30,7 @@ apache will be done one day
 
 > [!CAUTION]
 > help will not be given setting this up, what you see is what you get. (if there are any issues with the code itself support will be provided but thats it)
+
+
+For owner:
+I didnt really test locally, so if any errors occur. Please report it.
